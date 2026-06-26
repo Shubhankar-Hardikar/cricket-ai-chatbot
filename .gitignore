@@ -1,0 +1,8 @@
+# Secret API keys — never upload these
+backend/.env
+
+# Node modules — too large to upload
+frontend/node_modules/
+
+# React build folder
+frontend/build/
